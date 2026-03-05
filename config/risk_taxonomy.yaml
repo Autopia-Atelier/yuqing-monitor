@@ -1,0 +1,122 @@
+{
+  "version": "v1.0.0",
+  "topic_priority": [
+    "security_risk",
+    "competitor",
+    "service",
+    "price",
+    "product",
+    "brand",
+    "other"
+  ],
+  "topic_keywords": {
+    "security_risk": [
+      "安全",
+      "漏洞",
+      "攻击",
+      "注入",
+      "提示词注入",
+      "远程操控",
+      "远程控制",
+      "木马",
+      "后门",
+      "劫持",
+      "盗号",
+      "勒索",
+      "风险"
+    ],
+    "competitor": [
+      "竞品",
+      "替代",
+      "对标",
+      "openai",
+      "claude",
+      "deepseek",
+      "openclaw",
+      "openviking"
+    ],
+    "service": [
+      "客服",
+      "售后",
+      "封号",
+      "申诉",
+      "工单",
+      "退款"
+    ],
+    "price": [
+      "价格",
+      "收费",
+      "订阅",
+      "涨价",
+      "成本",
+      "token"
+    ],
+    "product": [
+      "功能",
+      "体验",
+      "稳定性",
+      "崩溃",
+      "性能",
+      "延迟",
+      "部署",
+      "agent"
+    ],
+    "brand": [
+      "evomap",
+      "evo map",
+      "品牌",
+      "口碑",
+      "声誉"
+    ]
+  },
+  "weights": {
+    "topic": {
+      "security_risk": 45,
+      "competitor": 18,
+      "service": 14,
+      "price": 10,
+      "product": 8,
+      "brand": 6,
+      "other": 3
+    },
+    "sentiment": {
+      "negative": 30,
+      "neutral": 8,
+      "positive": 0
+    },
+    "spread": {
+      "engagement_divisor": 20,
+      "max_points": 25
+    },
+    "trigger_bonus": {
+      "critical_terms": [
+        "远程操控",
+        "远程控制",
+        "提示词注入",
+        "漏洞",
+        "攻击",
+        "后门",
+        "木马",
+        "勒索"
+      ],
+      "bonus_points": 20
+    },
+    "llm": {
+      "enabled_default": true,
+      "weight_ratio": 0.4,
+      "negative_boost": 0.8,
+      "neutral_boost": 0.35,
+      "positive_boost": 0.0
+    }
+  },
+  "risk_level_thresholds": {
+    "L0": 0,
+    "L1": 35,
+    "L2": 60,
+    "L3": 85
+  },
+  "need_review_band": {
+    "min": 50,
+    "max": 70
+  }
+}

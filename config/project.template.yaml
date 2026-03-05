@@ -1,0 +1,29 @@
+project: evomap
+owner: ""
+description: ""
+
+defaults:
+  keyword: evomap
+  timezone: UTC
+  retention_days: 180
+
+pipelines:
+  xhs_fulltext:
+    enabled: true
+    platforms:
+      - xiaohongshu
+  xhs_comment_completeness:
+    enabled: true
+    platforms:
+      - xiaohongshu
+  zhihu_search:
+    enabled: false
+    platforms:
+      - zhihu
+
+output_contract:
+  required_artifacts:
+    - raw_jsonl
+    - summary_json
+    - report_md
+    - llm_jsonl

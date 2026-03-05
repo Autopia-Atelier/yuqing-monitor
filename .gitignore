@@ -1,0 +1,45 @@
+﻿# OS
+.DS_Store
+Thumbs.db
+
+# Python cache/build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual env
+venv/
+.venv/
+
+# Local env/config
+.env
+.env.local
+
+# Logs/temp
+logs/
+*.log
+*.tmp
+
+# Local runtime / artifacts
+.streamlit_home/
+.streamlit_local/
+TikHub-API-Python-SDK-V2-main/
+data/**
+!data/.gitkeep
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# Local scratch files
+response (1).json
+网页.html

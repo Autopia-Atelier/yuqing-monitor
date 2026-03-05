@@ -1,0 +1,35 @@
+{
+  "version": "v1.0.0",
+  "rules": [
+    {
+      "rule_name": "mention_spike_30m",
+      "platform": "*",
+      "metric": "mention_count",
+      "operator": ">=",
+      "threshold": 15,
+      "window_minutes": 30,
+      "priority": "P2",
+      "enabled": true
+    },
+    {
+      "rule_name": "negative_ratio_high_30m",
+      "platform": "*",
+      "metric": "negative_ratio",
+      "operator": ">=",
+      "threshold": 0.25,
+      "window_minutes": 30,
+      "priority": "P1",
+      "enabled": true
+    },
+    {
+      "rule_name": "engagement_spike_30m",
+      "platform": "*",
+      "metric": "engagement_sum",
+      "operator": ">=",
+      "threshold": 100,
+      "window_minutes": 30,
+      "priority": "P2",
+      "enabled": true
+    }
+  ]
+}

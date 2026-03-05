@@ -1,0 +1,26 @@
+{
+  "version": "v1.0.0",
+  "templates": [
+    {
+      "template_id": "legal_high_risk",
+      "risk_levels": ["L3"],
+      "platforms": ["xiaohongshu", "zhihu"],
+      "actions": ["证据固化", "法务评估", "平台申诉"],
+      "priority": "P0"
+    },
+    {
+      "template_id": "pr_mitigation",
+      "risk_levels": ["L2"],
+      "platforms": ["xiaohongshu", "zhihu"],
+      "actions": ["澄清内容", "FAQ对冲", "客服话术同步"],
+      "priority": "P1"
+    },
+    {
+      "template_id": "observe_only",
+      "risk_levels": ["L0", "L1"],
+      "platforms": ["xiaohongshu", "zhihu"],
+      "actions": ["持续监控", "无需升级"],
+      "priority": "P3"
+    }
+  ]
+}

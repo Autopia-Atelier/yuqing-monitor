@@ -1,0 +1,2 @@
+keyword,keyword_type,enabled,notes
+evomap,brand,true,仅保留核心关键词以降低抓取消耗
